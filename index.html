@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Desktop Director Home - Elias Vance</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2cc0d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#0a0a0a",
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        .film-grain {
+            pointer-events: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 50;
+            opacity: 0.04;
+            background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7SOxDkCry7eFsjMczqMxt54-pNPWl6I0Jk7Dk-7X2tzD1iSEg_DYHERQ0jcJGoGNTYr2oSe5YdN_LcZyEbIT7Gg-BLxR8RvFg7v1xPDW6FuNUgxE4UVAMAxplz5gsuc6F_PpUhvQ1xfbKx9ebMPdYYeLTQ-fbIJ8MvEwqHj6v1MmgWaMCxvT4xAmwh-l9Cnww5hQ5M0cWzRxwJk7spZgGVqX3RBPfHeJerET84XvtKlQ1ke4SZWLbZcYlRwXdSPDl3Ye2L67_7P1e');
+        }
+        .cinematic-vignette {
+            background: radial-gradient(circle, transparent 20%, rgba(0, 0, 0, 0.8) 100%);
+        }
+        body {
+            min-height: 100vh;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display selection:bg-primary selection:text-black overflow-hidden">
+    <div class="film-grain"></div>
+    <div class="relative flex h-screen w-full flex-col overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="h-full w-full bg-cover bg-center" data-alt="Cinematic wide shot of a misty forest landscape"
+                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDjJyndi-qRDlVaQWSVwlItBHYVAehhu0F4yPqtzNGkYZMlL1t83leYLcIofdNhVASPc-56XkkRx5EPfcwBSWex8TtMyNeQmBME44ZAgfgeqFrWdywgPmGxb7a8M2hW-eeJjZzKkwZksv5OVX_sDcPCC6Fv8DZsCS7yPYwb4NjRGivSHYbE3_mex48OMBmOW86MWHckiwp9A-XKgdlKjL5aupWZlfmfXfUx4sayMZLn9rWCw6Y8jQyVh4QHwFItr0JxSjvws_iSOaX6');">
+            </div>
+            <div class="absolute inset-0 bg-black/40 cinematic-vignette"></div>
+        </div>
+        <header class="relative z-10 flex items-center justify-between px-12 py-8">
+            <div class="text-white text-sm font-bold tracking-[0.4em] uppercase">
+                EV <span class="text-primary">/</span> PORTFOLIO
+            </div>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-white text-[11px] tracking-[0.3em] font-medium hover:text-primary transition-colors"
+                    href="#">HOME</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="#">WORK</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="#">ABOUT</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="#">CONTACT</a>
+            </nav>
+            <button
+                class="md:hidden flex items-center justify-center h-10 w-10 text-white hover:text-primary transition-colors">
+                <span class="material-symbols-outlined !text-[32px]">menu</span>
+            </button>
+        </header>
+        <main class="relative z-10 flex flex-1 flex-col items-center justify-center px-6 text-center">
+            <div class="mb-4">
+                <h1 class="text-white text-[60px] md:text-[100px] font-bold leading-none tracking-[-0.03em] uppercase">
+                    ELIAS VANCE
+                </h1>
+            </div>
+            <div class="mb-14">
+                <p class="text-white/90 text-xs md:text-sm font-light tracking-[0.6em] uppercase">
+                    Director <span class="text-primary px-3">|</span> Storyteller <span
+                        class="text-primary px-3">|</span> Visual Creator
+                </p>
+            </div>
+            <div class="flex flex-row gap-6 justify-center">
+                <button
+                    class="flex min-w-[180px] items-center justify-center h-14 px-10 bg-primary text-black text-xs font-bold tracking-[0.2em] uppercase transition-all hover:bg-white active:scale-95">
+                    WATCH REEL
+                </button>
+                <button
+                    class="flex min-w-[180px] items-center justify-center h-14 px-10 bg-transparent text-white border border-white/40 text-xs font-bold tracking-[0.2em] uppercase hover:bg-white hover:text-black hover:border-white transition-all active:scale-95">
+                    CONTACT
+                </button>
+            </div>
+        </main>
+        <footer class="relative z-10 flex flex-col items-center pb-10">
+            <div class="flex flex-col items-center gap-3">
+                <span class="text-white/40 text-[9px] tracking-[0.4em] uppercase">SCROLL TO EXPLORE</span>
+                <span class="material-symbols-outlined text-primary !text-xl">keyboard_arrow_down</span>
+            </div>
+        </footer>
+    </div>
+
+</body>
+
+</html>
