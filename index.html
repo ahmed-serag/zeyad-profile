@@ -71,15 +71,15 @@
         </div>
         <header class="relative z-10 flex items-center justify-between px-12 py-8">
             <div class="text-white text-sm font-bold tracking-[0.4em] uppercase">
-                EV <span class="text-primary">/</span> PORTFOLIO
+                ZA <span class="text-primary">/</span> PORTFOLIO
             </div>
             <nav class="hidden md:flex items-center gap-10">
                 <a class="text-white text-[11px] tracking-[0.3em] font-medium hover:text-primary transition-colors"
                     href="#">HOME</a>
                 <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
-                    href="#">WORK</a>
+                    href="/work.html">WORK</a>
                 <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
-                    href="about.html">ABOUT</a>
+                    href="/reel.html">REEL</a>
                 <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
                     href="/about.html">CONTACT</a>
             </nav>
@@ -91,7 +91,7 @@
         <main class="relative z-10 flex flex-1 flex-col items-center justify-center px-6 text-center">
             <div class="mb-4">
                 <h1 class="text-white text-[60px] md:text-[100px] font-bold leading-none tracking-[-0.03em] uppercase">
-                    ELIAS VANCE
+                    ZEYAD ABDALLAH
                 </h1>
             </div>
             <div class="mb-14">
@@ -101,24 +101,85 @@
                 </p>
             </div>
             <div class="flex flex-row gap-6 justify-center">
-                <button
+                <a href="/reel.html"
                     class="flex min-w-[180px] items-center justify-center h-14 px-10 bg-primary text-black text-xs font-bold tracking-[0.2em] uppercase transition-all hover:bg-white active:scale-95">
                     WATCH REEL
-                </button>
+                </a>
                 <a href="/about.html"
                     class="flex min-w-[180px] items-center justify-center h-14 px-10 bg-transparent text-white border border-white/40 text-xs font-bold tracking-[0.2em] uppercase hover:bg-white hover:text-black hover:border-white transition-all active:scale-95">
                     ABOUT
                 </a>
             </div>
         </main>
-        <footer class="relative z-10 flex flex-col items-center pb-10">
+        <!-- <footer class="relative z-10 flex flex-col items-center pb-10">
             <div class="flex flex-col items-center gap-3">
                 <span class="text-white/40 text-[9px] tracking-[0.4em] uppercase">SCROLL TO EXPLORE</span>
                 <span class="material-symbols-outlined text-primary !text-xl">keyboard_arrow_down</span>
             </div>
-        </footer>
+        </footer> -->
     </div>
 
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <!-- Backdrop with blur -->
+        <div class="absolute inset-0 bg-background-dark/95 backdrop-blur-md"></div>
+
+        <!-- Menu Content -->
+        <div class="relative h-full flex flex-col p-8">
+            <!-- Close Button -->
+            <div class="flex justify-end mb-12">
+                <button id="mobile-menu-close" class="text-white hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined !text-[32px]">close</span>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="flex flex-col items-center gap-8">
+                <a href="/"
+                    class="text-white text-2xl font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors">Home</a>
+                <a href="/work.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Work</a>
+                <a href="/reel.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Reel</a>
+                <a href="/about.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Contact</a>
+            </nav>
+
+            <!-- Social/Extra (Optional, matching footer aesthetic) -->
+            <div class="mt-auto flex flex-col items-center gap-4">
+                <span class="text-white/30 text-[10px] tracking-[0.4em] uppercase">Follow Us</span>
+                <div class="flex gap-6">
+                    <!-- Add social icons if needed or just keep it clean -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.querySelector('header button'); // Select existing burger button
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+        function toggleMenu() {
+            const isClosed = mobileMenuOverlay.classList.contains('translate-x-full');
+            if (isClosed) {
+                mobileMenuOverlay.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            } else {
+                mobileMenuOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = ''; // Restore scrolling
+            }
+        }
+
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMenu);
+        if (mobileMenuClose) mobileMenuClose.addEventListener('click', toggleMenu);
+
+        // Close on link click
+        document.querySelectorAll('#mobile-menu-overlay nav a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
 </body>
 
 </html>

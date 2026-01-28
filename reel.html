@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Director Portfolio - Showreel V1</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2cc0d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#0a0a0a", // Deep cinematic black
+                    },
+                    fontFamily: {
+                        "display": ["Spline Sans", "sans-serif"],
+                        "sans": ["Spline Sans", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary selection:text-black">
+    <!-- Top Navigation Bar -->
+    <header
+        class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md flex items-center justify-between px-6 py-4 md:px-12 md:py-8 transition-all duration-300">
+        <a href="/"
+            class="text-white text-sm font-bold tracking-[0.4em] uppercase hover:text-primary transition-colors">
+            ZA <span class="text-primary">/</span> PORTFOLIO
+        </a>
+        <nav class="hidden md:flex items-center gap-10">
+            <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                href="/">HOME</a>
+            <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                href="/work.html">WORK</a>
+            <a class="text-white text-[11px] tracking-[0.3em] font-medium hover:text-primary transition-colors"
+                href="/reel.html">REEL</a>
+            <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                href="/about.html">CONTACT</a>
+        </nav>
+        <button
+            class="md:hidden flex items-center justify-center h-10 w-10 text-white hover:text-primary transition-colors">
+            <span class="material-symbols-outlined !text-[32px]">menu</span>
+        </button>
+    </header>
+    <main class=" mx-auto px-6 pb-24">
+        <!-- Hero Section -->
+        <section class="pt-12 pb-16">
+            <div class="mb-8">
+                <h1 class="text-white tracking-tighter text-[40px] font-bold leading-none uppercase">
+                    Director Reel
+                </h1>
+                <div class="h-1 w-20 bg-primary mt-4 rounded-full"></div>
+            </div>
+            <div class="group relative">
+                <!-- Media Player -->
+                <div class="relative flex items-center justify-center bg-zinc-900 bg-cover bg-center aspect-video rounded-xl overflow-hidden shadow-2xl ring-1 ring-white/10"
+                    data-alt="Cinematic wide shot of a desert landscape at sunset"
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8a_xF1tAFWqgyE5roTxf543dApPCoHO7qhWy0AzlqpRR0Ci1eie3l79huT0lusWoSNZnCo9TP4a3-BKb7Lv9KXxxZHiywuxw0ABcOidGtJaQKrZDBNjx3OUrADrell2OF2I52uaS5PJEOM4EuTr4Dn3RN9zGhlqCy7XWLnJ1uNo6JYVc0m03Z_VPT8m9Pqq6gROt00GxDGyrhPFDhzBt0YxsXR-XX_wcBrta20bopiCs53Tz017Mp37dRBAtef-YnMXubUaP7s4ip");'>
+                    <div class="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-all duration-500"></div>
+                    <button
+                        class="relative z-10 flex shrink-0 items-center justify-center rounded-full size-20 bg-primary text-black shadow-lg hover:scale-105 transition-transform">
+                        <span class="material-symbols-outlined fill-icon text-3xl">play_arrow</span>
+                    </button>
+                    <!-- Player Controls (Subtle) -->
+                    <div class="absolute inset-x-0 bottom-0 px-6 py-4 bg-gradient-to-t from-black/80 to-transparent">
+                        <div class="flex h-1 items-center justify-center mb-3">
+                            <div class="h-1 flex-1 rounded-full bg-primary"></div>
+                            <div class="relative">
+                                <div class="absolute -left-1.5 -top-1.5 size-4 rounded-full bg-primary shadow-md"></div>
+                            </div>
+                            <div class="h-1 flex-1 rounded-full bg-white/20"></div>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <p class="text-white/80 text-xs font-medium tracking-widest">02:14</p>
+                            <p class="text-white/80 text-xs font-medium tracking-widest">04:30</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-4 flex justify-between items-start">
+                    <div>
+                        <p class="text-primary text-[10px] uppercase tracking-[0.2em] font-bold mb-1">Official Selection
+                            2024</p>
+                        <h3 class="text-lg font-medium text-white/90">Main Cinematic Showreel</h3>
+                    </div>
+                    <span class="material-symbols-outlined text-white/40">fullscreen</span>
+                </div>
+            </div>
+        </section>
+        <!-- Accent Divider -->
+        <div class="w-full h-px bg-primary/20 my-12"></div>
+        <!-- Selected Experience Section -->
+        <section class="pb-16">
+            <div class="mb-10">
+                <h2 class="text-white text-[24px] font-bold leading-tight tracking-tight uppercase">
+                    Selected Experience
+                </h2>
+                <div class="h-0.5 w-12 bg-primary mt-2 rounded-full"></div>
+            </div>
+            <!-- List of Works -->
+            <div class="space-y-16">
+                <!-- Project 1 -->
+                <div class="group">
+                    <div class="relative flex items-center justify-center bg-zinc-900 bg-cover bg-center aspect-video rounded-lg overflow-hidden ring-1 ring-white/10"
+                        data-alt="Monochrome urban street scene with high contrast lighting"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCP3dwhNXe01ZflMnNpjzJsfw1lI6L9EMyRmQ2WPAyA0VOVLmwDnD8OMGJVnxpVpvXoWNMpV27Z38XBJkTiA6962Jp11Qtx5fbpVDNGoBpBizdhc43_y4kKTFOH_QWH1j9wi2GkvYppyLVN_-AiZ_IiZGnK6TQXFC9dFRI35_558oiXsASEJYAC1wU09Es0F3ChzIA07Qzmy5oF9_kSoql1Z4tqNNUge1LhnaMupW5g_Wapn4zxTjTy88k-b8r2xss8lSFL1LLpr793");'>
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300">
+                        </div>
+                        <button
+                            class="relative z-10 flex shrink-0 items-center justify-center rounded-full size-14 bg-white/10 backdrop-blur-md text-white border border-white/20 hover:bg-primary hover:text-black hover:border-transparent transition-all">
+                            <span class="material-symbols-outlined fill-icon text-2xl">play_arrow</span>
+                        </button>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-base font-semibold text-white uppercase tracking-wider">Noir City: The
+                                Aftermath</h4>
+                            <p class="text-white/40 text-xs mt-1 tracking-wide">Brand Campaign | 2023</p>
+                        </div>
+                        <button class="text-primary hover:opacity-80 transition-opacity">
+                            <span class="material-symbols-outlined">launch</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="group">
+                    <div class="relative flex items-center justify-center bg-zinc-900 bg-cover bg-center aspect-video rounded-lg overflow-hidden ring-1 ring-white/10"
+                        data-alt="Abstract colorful light streaks on a dark background"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWWc9OWSM_n958tEMa5smepnpWjQcrv9tZYs6RcND64SP-ZUe3o9OrZLexXR5JSvRkWMrgSfK532hTgoeSET7qiWXjGskNfxkYyO3Op__gXqdpUkVzjQQZg9MlS0hfkO5c7dev-WpOGD1PFaYSY3uE9bEEV2W7rdPMK5vgVB0u-mHpgOd0yhyr706HFx7rqh_lpP54Hk5tUe33NntuQD-EbuJnqOe551evKmav7AubOn7XwDEXMfwRdBuOyMb2AhIO5iVOTmuwBpCg");'>
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-300">
+                        </div>
+                        <button
+                            class="relative z-10 flex shrink-0 items-center justify-center rounded-full size-14 bg-white/10 backdrop-blur-md text-white border border-white/20 hover:bg-primary hover:text-black hover:border-transparent transition-all">
+                            <span class="material-symbols-outlined fill-icon text-2xl">play_arrow</span>
+                        </button>
+                    </div>
+                    <div class="mt-4 flex justify-between items-center">
+                        <div>
+                            <h4 class="text-base font-semibold text-white uppercase tracking-wider">Ethereal Motion</h4>
+                            <p class="text-white/40 text-xs mt-1 tracking-wide">Music Video | 2024</p>
+                        </div>
+                        <button class="text-primary hover:opacity-80 transition-opacity">
+                            <span class="material-symbols-outlined">launch</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Footer Call to Action -->
+        <footer class="mt-12 text-center py-10 border-t border-white/5">
+            <p class="text-white/40 text-sm tracking-widest uppercase mb-4">Available for worldwide projects</p>
+            <a class="text-primary text-xl font-bold tracking-tight border-b border-primary/30 hover:border-primary transition-all"
+                href="about.html">
+                GET IN TOUCH
+            </a>
+        </footer>
+    </main>
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <!-- Backdrop with blur -->
+        <div class="absolute inset-0 bg-background-dark/95 backdrop-blur-md"></div>
+
+        <!-- Menu Content -->
+        <div class="relative h-full flex flex-col p-8">
+            <!-- Close Button -->
+            <div class="flex justify-end mb-12">
+                <button id="mobile-menu-close" class="text-white hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined !text-[32px]">close</span>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="flex flex-col items-center gap-8">
+                <a href="/"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Home</a>
+                <a href="/work.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Work</a>
+                <a href="/reel.html"
+                    class="text-white text-2xl font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors">Reel</a>
+                <a href="/about.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <script>
+        // Update selector to match the specific button structure in reel.html
+        const mobileMenuBtn = document.querySelector('header button');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+        function toggleMenu() {
+            const isClosed = mobileMenuOverlay.classList.contains('translate-x-full');
+            if (isClosed) {
+                mobileMenuOverlay.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenuOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = '';
+            }
+        }
+
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMenu);
+        if (mobileMenuClose) mobileMenuClose.addEventListener('click', toggleMenu);
+
+        document.querySelectorAll('#mobile-menu-overlay nav a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+</body>
+
+</html>

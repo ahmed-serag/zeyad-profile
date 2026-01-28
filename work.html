@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfolio Highlights V2</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2cc0d",
+                        "background-dark": "#0a0a0a",
+                        "surface": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        .film-grain {
+            position: relative;
+        }
+        .film-grain::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBqd-uvZMTASdkWv7cbjQPxpAVlWBGuQzsZ5GUhfdLdeAJkdqp66cOykWoW29fVPHcHiej4yoxfN92ep3mBFUzpUB5X0V6mDevwRAgxx4HM4OqfKYvJRLGXKfeqSuKt9xnnjJyu6JTQflb95KuhhWk1ssBcnd2imIcFhGta-YNLWHwef6wNeH0rOFQLXPLds0IGTz6Pg8C517fAJaTv5QRQELJIaxNYMBQo4c4pPhW-3oXTHt8eld_8VuKTkUvj-71xSmiMu9PeKV3G);
+            opacity: 0.04;
+            pointer-events: none;
+            z-index: 10;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .letter-spacing-extra {
+            letter-spacing: 0.4em;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark font-display text-white">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col mx-auto border-x border-white/5 shadow-2xl film-grain overflow-x-hidden">
+        <header
+            class="sticky top-0 z-50 bg-background-dark/90 backdrop-blur-lg border-b border-white/5 flex items-center justify-between px-6 py-4 md:px-12 md:py-8 transition-all duration-300">
+            <a href="/"
+                class="text-white text-sm font-bold tracking-[0.4em] uppercase hover:text-primary transition-colors">
+                ZA <span class="text-primary">/</span> PORTFOLIO
+            </a>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/">HOME</a>
+                <a class="text-white text-[11px] tracking-[0.3em] font-medium hover:text-primary transition-colors"
+                    href="/work.html">WORK</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/reel.html">REEL</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/about.html">CONTACT</a>
+            </nav>
+            <button
+                class="md:hidden flex items-center justify-center h-10 w-10 text-white hover:text-primary transition-colors">
+                <span class="material-symbols-outlined !text-[32px]">menu</span>
+            </button>
+        </header>
+        <section class="py-12 bg-black/40">
+            <div class="px-6 mb-8 text-center">
+                <p class="text-[9px] font-bold tracking-[0.5em] text-white/30 uppercase">Collaborations</p>
+            </div>
+            <div class="flex flex-col items-center">
+                <div class="flex overflow-x-auto w-full gap-12 px-12 snap-x snap-mandatory hide-scrollbar items-center">
+                    <div class="shrink-0 snap-center">
+                        <img alt="Studio Logo" class="h-8 opacity-50 contrast-125"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaNIYeAZMTXlv8YTCQT_g2HHro_qToO-_q2xtRAhzoHNteKMMa00Doe1_zbtATJHnH2cSuD3YsCLFSSOGj3MWR0V_Y5UkZR7aFxXO23vFt4vfpFFrORxkLRMxhL6R5KVKv_MSq7MLGcbRs4Nf4ykzwiRXvvvVUwYwvGdwOqXA_g4dC6GUVXrf3x1PndjxtWy6dbYqAq8vwA5sQNO3qP4tKs3PKb2MOqikQk4_vL44nsDS0vHLXEJLaVJRaHBIiW5pJzDRNEMuFuGRU" />
+                    </div>
+                    <div class="shrink-0 snap-center">
+                        <img alt="Studio Logo" class="h-10 grayscale opacity-100 invert"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6DgOygseZ559lf8Vja9JHBOZxLfZGwlXPyxrzzA4q5tZ4fjqPwe8ZNVwBfYHFD5PYIhFYxQPz9SOK7u2v4qo6MbmldOrgOw62ZUqNuZpllPre4eFISZbmgOBIevtfnhb8uTNPTapa_LnGADDd0xvgjPx9jo1GilMczpNUE1RxuJr6wyb_mwX7PRhoGRonJCCBkFrtGbBG_GlF5sME4jbX_lYbD3aDBr85yc9_11Agesig7PHfSFxWE4apTpIPw3ZqOuao3RAY-EE2" />
+                    </div>
+                    <div class="shrink-0 snap-center">
+                        <img alt="Studio Logo" class="h-8 opacity-50 grayscale"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf-BciVE1adQm3uAsZzmcaV2QYGeBL9BcBVyUHS00sQKsOlbBeYJHc8qOBESsAHoTio2l5Ys4yF_bEECGr03-_ijKUWzbeD9ldapcIMqVs2mWEAHe_O07mqLuE32FZ6LPj8KrTGZyXL-sYLQL8WSOJPhEcTRscc_EEeZss1lbmNc3dE1da8k6hypv0SM8P624KE2iOfVEVd-Sv74i-3QmmIT4w-OiRKgTzwbPnyiJeHH-YYqVpnfVB8bFEoew6PAiyav2ZmRcbbFpz" />
+                    </div>
+                </div>
+                <div class="flex gap-2 mt-8">
+                    <div class="size-1.5 rounded-full bg-white/20"></div>
+                    <div class="size-1.5 rounded-full bg-primary"></div>
+                    <div class="size-1.5 rounded-full bg-white/20"></div>
+                </div>
+            </div>
+        </section>
+        <section class="py-12 px-4">
+            <div class="flex items-center gap-4 mb-8 px-2">
+                <h3 class="text-[10px] font-black tracking-[0.4em] text-white uppercase shrink-0">BTS / ARCHIVE</h3>
+                <div class="h-[1px] flex-1 bg-white/10"></div>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+                <div class="aspect-square bg-surface overflow-hidden relative border border-white/5">
+                    <img class="w-full h-full object-cover grayscale opacity-60"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgb3_xiQGxZxhvHeGmM1cuW03Chm6ODm-iKE7raOWDj4L7khAQMBn9ywK-aqW60oJRryviTs2ZYX1LbYpU0GWlHyUBag23kQy7a_glZcYjhLTNtzXYz24EsJk2ftTjUwL7XtapO_GEnyzBDdP32-H5au6z3aLgQNXHAhMapkULSAWGBL3JbsmGsX5LULcqbE-AGlmHin7XrfC2JR-QY6ZNT36ZQScVfQzCSXE3487MwCs72N8H_b1yZz8Mdgaly_JHF1D40mRPP3_U" />
+                </div>
+                <div class="aspect-square bg-surface overflow-hidden relative border-2 border-primary">
+                    <img class="w-full h-full object-cover"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAetDMgvjViyKMNz4iNn6dqU9oLHicMrUZG5PzuvfGHW75n8GsErCgt5fKlooINVqWQzZByG5ZYOfVpantSiLRiWJVlMvmmORjoEmtvXXW-Uhu1Ru9ZEO5nzX7MARq7AU0EkKNuBtW_zHU94RXCgeOBA0ZUA5IozlZlFPZ74Mfw0W3m5txyJqfs-3YeQLBErBabV-yk-IOKPK6K7KTMKIvPYMUjD_iQ5Ncv3QikAaqSOaLlmqOfS7KV5TGJ0enNLI6uMx8vRukGAvYb" />
+                    <div class="absolute bottom-1 right-1">
+                        <span class="material-symbols-outlined text-[10px] text-primary">circle</span>
+                    </div>
+                </div>
+                <div class="aspect-square bg-surface overflow-hidden relative border border-white/5">
+                    <img class="w-full h-full object-cover grayscale opacity-60"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvu3HF3QG3eSVB3wXfym9Rxac5mdxUaNQDOIrdEtRt4pCP3oufU-c6hD2kyGwrjW4TGtgbnd8MDZXIEKE0zDxDKcs5a6DLiRv9aVeFQSTyIh2G2g8wh4qLGNW7eX87LMDUIDS5iMd8r73QlnAQLcd4456S-hlewqQ47D2PRubbNvYILwAYVmsCoKZXdCqp-oVQ--r8wHXdmlWD6HIXcM-xjcny8OKo0jvic2j_xQus27QQwSwIVv5eyqfqe0XbezKMVN2kpyr1NNeI" />
+                </div>
+                <div class="aspect-square bg-surface overflow-hidden relative border border-white/5">
+                    <img class="w-full h-full object-cover grayscale opacity-60"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXGq9fZgk9Zowt7-4-8giPn_6gEBNxCaFGD2-36x70kF7-2xM6vAc-T5xreT9Ug393gErVCOq7ePdyVDjG8LzZIS3rr5jkIwuCKfQBRBf_FnsEZegClXhTarfkTbwFoSTVRo_wbdn40Iz_UuV_RGoCJMd_gujCMpWohn13uyfjlpiPvSVAW32-6J0wzrbPMp8vGr7wgMrPV3aykcyBK4IceS38z8fqC2WUlR-SQVD2a325nsyJHKZpUJJ-djPBen18WqQbOydMMpxH" />
+                </div>
+                <div class="aspect-square bg-surface overflow-hidden relative border border-white/5">
+                    <img class="w-full h-full object-cover grayscale opacity-60"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAogBN2NBe_KZys5tFdvUDkogl7YVvM40NcmeCmk6O4y88c5ChGOTTbZgmzjkihqdPLPk4i9w4fSGpCEL_kwxhYd3t_n8cSG_D_QJJpVckX-a7eM7IUV7r-OBr3cF4_zHv7OU60XtX7wzBYTZDgLNW3k1hU5SihMcl9XQWfiKrCbIRSLBFD3NVbYm__CZUXbo86iCEHbDtQc01Vzip6FpekeWWODkLMGf9nl6hvRA5Q02Z5PJITLmoWACgR-i0QPrnH7p9ieYvDn-zP" />
+                </div>
+                <div class="aspect-square bg-surface overflow-hidden relative border border-white/5">
+                    <img class="w-full h-full object-cover grayscale opacity-60"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI-eKDxi0YuvKVIKpz0BU1yNhJtriGFDfnYgKZyREmn9V4JUXte8L7NPgidHgZiq8X3qv3FLINkXrX3Hnc81rybSXIYbA9qDDho8BTQnqXlJU3Z-s1ecfVB_O__odqeTSsztawMUpi79Aud5s3gIuOfsnivw0x6-A8qf5KwHlSd5uD2Z21GXmesHk3TvCMhmOb3go8WbXOIHkfBA-2whb4bxqvQ2urW3hd81G02mfiR762-B2MHfhONEs09bj2zIG-3q3uMET1dx8B" />
+                </div>
+            </div>
+        </section>
+        <section class="py-12 bg-black">
+            <div class="px-6 mb-10">
+                <h3 class="text-[10px] font-black tracking-[0.4em] text-primary uppercase">FEATURED PROJECTS</h3>
+            </div>
+            <div class="flex flex-col gap-16">
+                <div class="flex flex-col gap-6">
+                    <div class="relative w-full aspect-video bg-surface overflow-hidden">
+                        <img class="w-full h-full object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvu3HF3QG3eSVB3wXfym9Rxac5mdxUaNQDOIrdEtRt4pCP3oufU-c6hD2kyGwrjW4TGtgbnd8MDZXIEKE0zDxDKcs5a6DLiRv9aVeFQSTyIh2G2g8wh4qLGNW7eX87LMDUIDS5iMd8r73QlnAQLcd4456S-hlewqQ47D2PRubbNvYILwAYVmsCoKZXdCqp-oVQ--r8wHXdmlWD6HIXcM-xjcny8OKo0jvic2j_xQus27QQwSwIVv5eyqfqe0XbezKMVN2kpyr1NNeI" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div
+                                class="size-16 rounded-full border border-white/20 backdrop-blur-sm flex items-center justify-center group cursor-pointer hover:border-primary transition-all duration-300">
+                                <span
+                                    class="material-symbols-outlined text-3xl font-light text-white group-hover:text-primary">play_arrow</span>
+                            </div>
+                        </div>
+                        <div class="absolute bottom-4 left-6">
+                            <span
+                                class="text-[8px] bg-primary text-black font-black px-2 py-0.5 tracking-widest uppercase">4K
+                                RAW</span>
+                        </div>
+                    </div>
+                    <div class="px-6 flex justify-between items-end">
+                        <div class="flex flex-col gap-1">
+                            <h4 class="text-2xl font-black tracking-tight uppercase leading-none">NOCTURNAL</h4>
+                            <p class="text-[10px] text-white/40 tracking-[0.2em] font-medium">FASHION FILM / 2024</p>
+                        </div>
+                        <div class="flex flex-col items-end">
+                            <span class="text-[10px] font-bold text-primary tracking-widest">DIR. VANCE</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-6">
+                    <div class="relative w-full aspect-video bg-surface overflow-hidden border-y border-white/5">
+                        <img class="w-full h-full object-cover"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgb3_xiQGxZxhvHeGmM1cuW03Chm6ODm-iKE7raOWDj4L7khAQMBn9ywK-aqW60oJRryviTs2ZYX1LbYpU0GWlHyUBag23kQy7a_glZcYjhLTNtzXYz24EsJk2ftTjUwL7XtapO_GEnyzBDdP32-H5au6z3aLgQNXHAhMapkULSAWGBL3JbsmGsX5LULcqbE-AGlmHin7XrfC2JR-QY6ZNT36ZQScVfQzCSXE3487MwCs72N8H_b1yZz8Mdgaly_JHF1D40mRPP3_U" />
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div
+                                class="size-16 rounded-full border border-white/20 backdrop-blur-sm flex items-center justify-center group cursor-pointer">
+                                <span class="material-symbols-outlined text-3xl font-light text-white">play_arrow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 flex justify-between items-end">
+                        <div class="flex flex-col gap-1">
+                            <h4 class="text-2xl font-black tracking-tight uppercase leading-none">THE APERTURE</h4>
+                            <p class="text-[10px] text-white/40 tracking-[0.2em] font-medium">SHORT STORY / 2023</p>
+                        </div>
+                        <div class="flex flex-col items-end">
+                            <span class="text-[10px] font-bold text-primary tracking-widest">A24 SELECTION</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="mt-auto bg-black p-12 flex flex-col items-center gap-10 border-t border-white/10">
+            <div class="text-center">
+                <p class="text-[10px] tracking-[0.5em] text-white/40 uppercase mb-4">Availability: Open</p>
+                <h5 class="text-3xl font-black tracking-tighter italic">JULIAN@STUDIO.FILM</h5>
+            </div>
+            <div class="flex gap-12 text-white/20">
+                <span
+                    class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">language</span>
+                <span
+                    class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">movie_edit</span>
+                <span
+                    class="material-symbols-outlined hover:text-primary transition-colors cursor-pointer">photo_camera</span>
+            </div>
+            <p class="text-[8px] tracking-[0.3em] text-white/20 uppercase">© 2024 Julian Vance — All Rights Reserved</p>
+        </div>
+        <div class="fixed right-4 bottom-24 flex flex-col gap-3">
+            <div class="w-0.5 h-12 bg-white/10 relative">
+                <div class="absolute top-0 w-full h-4 bg-primary shadow-[0_0_10px_#f2cc0d]"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <!-- Backdrop with blur -->
+        <div class="absolute inset-0 bg-background-dark/95 backdrop-blur-md"></div>
+
+        <!-- Menu Content -->
+        <div class="relative h-full flex flex-col p-8">
+            <!-- Close Button -->
+            <div class="flex justify-end mb-12">
+                <button id="mobile-menu-close" class="text-white hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined !text-[32px]">close</span>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="flex flex-col items-center gap-8">
+                <a href="/"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Home</a>
+                <a href="/work.html"
+                    class="text-white text-2xl font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors">Work</a>
+                <a href="/reel.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Reel</a>
+                <a href="/about.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.querySelector('header button');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+        function toggleMenu() {
+            const isClosed = mobileMenuOverlay.classList.contains('translate-x-full');
+            if (isClosed) {
+                mobileMenuOverlay.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenuOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = '';
+            }
+        }
+
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMenu);
+        if (mobileMenuClose) mobileMenuClose.addEventListener('click', toggleMenu);
+
+        document.querySelectorAll('#mobile-menu-overlay nav a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
+</body>
+
+</html>

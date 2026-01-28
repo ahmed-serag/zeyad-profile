@@ -65,16 +65,27 @@
     <div
         class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
         <!-- TopAppBar -->
-        <nav
-            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50">
-            <a href="/" class="text-black dark:text-white flex size-12 shrink-0 items-center justify-start">
-                <span
-                    class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">arrow_back</span>
+        <header
+            class="sticky top-0 z-50 bg-background-dark/90 backdrop-blur-lg border-b border-white/5 flex items-center justify-between px-6 py-4 md:px-12 md:py-8 transition-all duration-300">
+            <a href="/"
+                class="text-white text-sm font-bold tracking-[0.4em] uppercase hover:text-primary transition-colors">
+                ZA <span class="text-primary">/</span> PORTFOLIO
             </a>
-            <h2
-                class="text-black dark:text-white text-[10px] font-bold leading-tight tracking-[0.3em] flex-1 text-center pr-12 uppercase">
-                About &amp; Contact</h2>
-        </nav>
+            <nav class="hidden md:flex items-center gap-10">
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/">HOME</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/work.html">WORK</a>
+                <a class="text-white/70 text-[11px] tracking-[0.3em] font-medium hover:text-white transition-colors"
+                    href="/reel.html">REEL</a>
+                <a class="text-white text-[11px] tracking-[0.3em] font-medium hover:text-primary transition-colors"
+                    href="/about.html">CONTACT</a>
+            </nav>
+            <button
+                class="md:hidden flex items-center justify-center h-10 w-10 text-white hover:text-primary transition-colors">
+                <span class="material-symbols-outlined !text-[32px]">menu</span>
+            </button>
+        </header>
         <main class="flex-1 flex flex-col items-center justify-center px-6 py-12 mx-auto">
             <!-- HeadlineText (Visual Title) -->
             <div class="mb-12">
@@ -188,6 +199,58 @@
             </div>
         </footer>
     </div>
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <!-- Backdrop with blur -->
+        <div class="absolute inset-0 bg-background-dark/95 backdrop-blur-md"></div>
+
+        <!-- Menu Content -->
+        <div class="relative h-full flex flex-col p-8">
+            <!-- Close Button -->
+            <div class="flex justify-end mb-12">
+                <button id="mobile-menu-close" class="text-white hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined !text-[32px]">close</span>
+                </button>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="flex flex-col items-center gap-8">
+                <a href="/"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Home</a>
+                <a href="/work.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Work</a>
+                <a href="/reel.html"
+                    class="text-white/70 text-2xl font-bold tracking-[0.2em] uppercase hover:text-white transition-colors">Reel</a>
+                <a href="/about.html"
+                    class="text-white text-2xl font-bold tracking-[0.2em] uppercase hover:text-primary transition-colors">Contact</a>
+            </nav>
+        </div>
+    </div>
+
+    <script>
+        const mobileMenuBtn = document.querySelector('header button');
+        const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+
+        function toggleMenu() {
+            const isClosed = mobileMenuOverlay.classList.contains('translate-x-full');
+            if (isClosed) {
+                mobileMenuOverlay.classList.remove('translate-x-full');
+                document.body.style.overflow = 'hidden';
+            } else {
+                mobileMenuOverlay.classList.add('translate-x-full');
+                document.body.style.overflow = '';
+            }
+        }
+
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMenu);
+        if (mobileMenuClose) mobileMenuClose.addEventListener('click', toggleMenu);
+
+        document.querySelectorAll('#mobile-menu-overlay nav a').forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
+    </script>
 </body>
 
 </html>
