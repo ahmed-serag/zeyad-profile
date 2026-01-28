@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>About &amp; Contact V2 - Cinematic Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f2cc0d",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#181711",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Space Grotesk", "Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .cinematic-shadow {
+            text-shadow: 0 0 20px rgba(242, 204, 13, 0.15);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-white transition-colors duration-300">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+        <!-- TopAppBar -->
+        <nav
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-50">
+            <a href="/" class="text-black dark:text-white flex size-12 shrink-0 items-center justify-start">
+                <span
+                    class="material-symbols-outlined cursor-pointer hover:text-primary transition-colors">arrow_back</span>
+            </a>
+            <h2
+                class="text-black dark:text-white text-[10px] font-bold leading-tight tracking-[0.3em] flex-1 text-center pr-12 uppercase">
+                About &amp; Contact</h2>
+        </nav>
+        <main class="flex-1 flex flex-col items-center justify-center px-6 py-12 mx-auto">
+            <!-- HeadlineText (Visual Title) -->
+            <div class="mb-12">
+                <h1
+                    class="text-black dark:text-white tracking-[0.2em] text-[12px] font-bold leading-tight text-center uppercase border-b border-primary/30 pb-4 inline-block mx-auto">
+                    The Creative Vision
+                </h1>
+            </div>
+            <!-- About Section (BodyText - Centered & Larger) -->
+            <section class="mb-20">
+                <p
+                    class="text-black dark:text-white text-xl md:text-2xl font-light leading-relaxed text-center px-4 cinematic-shadow">
+                    Crafting cinematic narratives through a minimalist lens. Every frame is a deliberate choice, every
+                    sound a conscious breath. Specializing in high-contrast visual storytelling for independent features
+                    and global brands that dare to be different.
+                </p>
+                <div class="mt-8 flex justify-center">
+                    <div class="w-1 h-8 bg-primary"></div>
+                </div>
+            </section>
+            <!-- SectionHeader -->
+            <div class="w-full">
+                <h4
+                    class="text-primary text-[10px] font-bold leading-normal tracking-[0.4em] px-4 py-8 text-center uppercase">
+                    Get In Touch</h4>
+            </div>
+            <!-- Contact List (Vertical List Items) -->
+            <div class="w-full space-y-4 max-w-xs mx-auto">
+                <!-- ListItem 1 -->
+                <a class="flex items-center gap-4 bg-transparent border border-black/5 dark:border-white/5 hover:border-primary/50 px-4 min-h-16 justify-between group transition-all duration-300 rounded-lg"
+                    href="mailto:hello@filmdirector.com">
+                    <div class="flex items-center gap-4">
+                        <div class="text-primary flex items-center justify-center shrink-0 size-8">
+                            <span class="material-symbols-outlined text-[18px]">alternate_email</span>
+                        </div>
+                        <p class="text-black dark:text-white text-sm font-medium leading-normal flex-1 tracking-wider">
+                            Email Direct</p>
+                    </div>
+                    <div class="shrink-0">
+                        <span
+                            class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </a>
+                <!-- ListItem 2 -->
+                <a class="flex items-center gap-4 bg-transparent border border-black/5 dark:border-white/5 hover:border-primary/50 px-4 min-h-16 justify-between group transition-all duration-300 rounded-lg"
+                    href="#">
+                    <div class="flex items-center gap-4">
+                        <div class="text-primary flex items-center justify-center shrink-0 size-8">
+                            <span class="material-symbols-outlined text-[18px]">camera_roll</span>
+                        </div>
+                        <p class="text-black dark:text-white text-sm font-medium leading-normal flex-1 tracking-wider">
+                            Instagram</p>
+                    </div>
+                    <div class="shrink-0">
+                        <span
+                            class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </a>
+                <!-- ListItem 3 -->
+                <a class="flex items-center gap-4 bg-transparent border border-black/5 dark:border-white/5 hover:border-primary/50 px-4 min-h-16 justify-between group transition-all duration-300 rounded-lg"
+                    href="#">
+                    <div class="flex items-center gap-4">
+                        <div class="text-primary flex items-center justify-center shrink-0 size-8">
+                            <span class="material-symbols-outlined text-[18px]">movie</span>
+                        </div>
+                        <p class="text-black dark:text-white text-sm font-medium leading-normal flex-1 tracking-wider">
+                            Vimeo Showcase</p>
+                    </div>
+                    <div class="shrink-0">
+                        <span
+                            class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </a>
+                <!-- ListItem 4 -->
+                <a class="flex items-center gap-4 bg-transparent border border-black/5 dark:border-white/5 hover:border-primary/50 px-4 min-h-16 justify-between group transition-all duration-300 rounded-lg"
+                    href="#">
+                    <div class="flex items-center gap-4">
+                        <div class="text-primary flex items-center justify-center shrink-0 size-8">
+                            <span class="material-symbols-outlined text-[18px]">business_center</span>
+                        </div>
+                        <p class="text-black dark:text-white text-sm font-medium leading-normal flex-1 tracking-wider">
+                            Agency Rep</p>
+                    </div>
+                    <div class="shrink-0">
+                        <span
+                            class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors">north_east</span>
+                    </div>
+                </a>
+            </div>
+            <!-- Minimalist Branding Image -->
+            <div class="mt-24 mb-12 w-full flex flex-col items-center">
+                <div
+                    class="w-16 h-16 rounded-full border border-primary/20 flex items-center justify-center overflow-hidden grayscale">
+                    <img alt="Director Portrait" class="w-full h-full object-cover"
+                        data-alt="Monochrome portrait of a film director looking away"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMl7MReSELKddx-38pEVB-QojgyK1axhjtukVzVeXWy3D7POpJSERG-z0HsIJYbQZ_TPhsLmYxSJ5vIe8CYfnEkpJDT83tKWXEAn2fWvYMEkQRHqbxZMeb_Cz4294LP6dEWZFp0CoMeqjHUEM9FAiVoo1iVEEOCuCQOzwGyJWNGu8uKBeUuh9k2qkeJqrLol90tCGNusTBOT411bs55EgluXE5VmpOxCepx20M14vdOaEYG7zeCxH0aMQEuaKBetC9uE5mSnBRHo-d" />
+                </div>
+                <p class="mt-6 text-[10px] text-black/40 dark:text-white/40 tracking-[0.2em] uppercase">Est. 2014 —
+                    London, UK</p>
+            </div>
+        </main>
+        <!-- Footer / Credits Screen Style -->
+        <footer class="pb-12 pt-4 px-4">
+            <div class="flex flex-col items-center justify-center gap-2">
+                <div class="text-primary flex items-center justify-center size-10">
+                    <span class="material-symbols-outlined text-[32px]">flare</span>
+                </div>
+                <p class="text-black/30 dark:text-white/30 text-[9px] font-bold tracking-[0.5em] uppercase text-center">
+                    All Rights Reserved © 2024
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
